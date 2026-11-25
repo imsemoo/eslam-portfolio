@@ -44,6 +44,11 @@
       "id": "rtl",
       "label": "Arabic, right to left",
       "group": "need"
+    },
+    {
+      "id": "brand",
+      "label": "Logo and brand identity",
+      "group": "need"
     }
   ],
   "orders": {
@@ -58,6 +63,7 @@
       "aljarmaq",
       "devlo",
       "nuqta",
+      "caniapply",
       "toolora",
       "qudsn",
       "kevla",
@@ -1199,12 +1205,12 @@
     },
     {
       "slug": "toolora",
-      "name": "Toolora",
+      "name": "Wayfind",
       "tier": 1,
-      "client": "My own product, in development",
+      "client": "My own product",
       "where": "",
       "lang": "en",
-      "role": "Design, architecture, front-end and back-end",
+      "role": "Brand identity, design, architecture, front-end and back-end",
       "stack": [
         "Laravel 13",
         "Vue 3",
@@ -1214,12 +1220,12 @@
       ],
       "tags": [
         "apps",
-        "design"
+        "design",
+        "brand"
       ],
-      "summary": "45 privacy-first online tools, each on its own indexable page and each running in the browser: no account, no analytics, no third-party request. Laravel 13 with Vue 3 islands and TypeScript, tests at three layers. Not public yet.",
-      "url": "",
-      "image": "toolora.png",
-      "caption": "toolora, not public yet"
+      "summary": "45 privacy-first online tools at wayfindthemes.com, each running in the browser: no account, no analytics, nothing uploaded. I made its identity as a signage system: a W-arrow plate for the logo, a numbered metro line for each tool category, airport yellow on ink and Overpass type. Laravel 13 with Vue 3 islands and TypeScript, tests at three layers.",
+      "url": "https://wayfindthemes.com/",
+      "image": "toolora.png"
     },
     {
       "slug": "ahsebli",
@@ -1229,7 +1235,7 @@
       "client": "My own product",
       "where": "Saudi Arabia, Gulf, Egypt",
       "lang": "ar",
-      "role": "Design, build and everything else",
+      "role": "Brand identity, design, build and everything else",
       "stack": [
         "PWA",
         "Service worker",
@@ -1239,11 +1245,37 @@
       "tags": [
         "apps",
         "design",
-        "rtl"
+        "rtl",
+        "brand"
       ],
-      "summary": "Over a hundred Arabic financial calculators. Installable, and a saved calculator keeps working with no connection.",
+      "summary": "Over a hundred Arabic calculators, with an identity of its own: an equals sign inside a speech bubble, the long bar the question and the short one the answer, both starting from the right like an Arabic line. Reem Kufi for headings, Readex Pro for the figures. Installable, and a saved calculator keeps working with no connection.",
       "url": "https://ahsebli.com/",
       "image": "ahsebli.png"
+    },
+    {
+      "slug": "caniapply",
+      "name": "CanIApply",
+      "tier": 2,
+      "client": "My own open-source tool",
+      "where": "",
+      "lang": "bi",
+      "role": "Brand identity, design and build",
+      "stack": [
+        "Laravel",
+        "PHP",
+        "Docker",
+        "Arabic and English"
+      ],
+      "tags": [
+        "apps",
+        "design",
+        "rtl",
+        "brand"
+      ],
+      "summary": "An open-source tool that reads remote job posts and finds the one sentence that decides whether you can apply from your country, then shows it as proof. The identity says the same thing: square brackets for the post's scope and a square dot for you, inside when you can apply. Cobalt for actions; green, amber and rust only for verdicts.",
+      "url": "https://github.com/imsemoo/caniapply",
+      "code": "https://github.com/imsemoo/caniapply",
+      "image": "caniapply.png"
     },
     {
       "slug": "matn",

@@ -1,10 +1,10 @@
 {
  "lists": {
   "filter_groups": "7eb1861d9c",
-  "filters": "3d7b67cb0e",
+  "filters": "81a25f97c9",
   "hero": "06d345270e",
   "places": "27f5cfaa25",
-  "stack": "7e185100a8"
+  "stack": "b9e0298c47"
  },
  "projects": {
   "abaad": {
@@ -17,7 +17,7 @@
   },
   "ahsebli": {
    "client": "cf7d03334d",
-   "role": "2d33ec10cf"
+   "role": "a74a746ef5"
   },
   "aljarmaq": {
    "client": "f05922c213",
@@ -46,6 +46,10 @@
   "buruj": {
    "client": "98dee6fb95",
    "role": "fdff1e5a3c"
+  },
+  "caniapply": {
+   "client": "2f01480793",
+   "role": "415beb6ec1"
   },
   "couriernow": {
    "client": "481a4f2a76",
@@ -458,9 +462,8 @@
    "role": "fdff1e5a3c"
   },
   "toolora": {
-   "caption": "5907417912",
-   "client": "1124020a7e",
-   "role": "7d838f566a"
+   "client": "cf7d03334d",
+   "role": "f608bc42fe"
   },
   "visaoman": {
    "client": "a7130a586f",
@@ -495,7 +498,7 @@
   }
  },
  "template": {
-  "about": "9a27945479",
+  "about": "75b07827af",
   "briefs": "0080560f8c",
   "contact": "12219c5ab8",
   "foot": "e3e2003de3",
