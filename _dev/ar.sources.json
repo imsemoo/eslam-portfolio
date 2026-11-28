@@ -4,7 +4,7 @@
   "filters": "81a25f97c9",
   "hero": "06d345270e",
   "places": "27f5cfaa25",
-  "stack": "b9e0298c47"
+  "stack": "063efbb22a"
  },
  "projects": {
   "abaad": {
@@ -407,6 +407,10 @@
   "musnad": {
    "client": "e1879c0583",
    "role": "de0351bbff"
+  },
+  "netto": {
+   "client": "228715d765",
+   "role": "ee23a1d139"
   },
   "nuqta": {
    "caption": "5872ea85a3",

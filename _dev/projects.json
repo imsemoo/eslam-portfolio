@@ -57,6 +57,7 @@
       "qasioun",
       "freightzone",
       "cutaway",
+      "netto",
       "mo3ta",
       "watad",
       "arbetsbil",
@@ -1276,6 +1277,29 @@
       "url": "https://github.com/imsemoo/caniapply",
       "code": "https://github.com/imsemoo/caniapply",
       "image": "caniapply.png"
+    },
+    {
+      "slug": "netto",
+      "name": "Netto",
+      "tier": 2,
+      "client": "SaaS concept with sample data",
+      "where": "",
+      "lang": "en",
+      "role": "Concept, design and build",
+      "stack": [
+        "Vue 3",
+        "TypeScript",
+        "Vite",
+        "Charts"
+      ],
+      "tags": [
+        "apps",
+        "design"
+      ],
+      "summary": "A concept product that shows an online store what it kept on each order after product cost, ads, shipping, payment fees and returns. On its sample data a month of $48,210 in revenue keeps $6,904, and the landing page opens on that drop. Behind it, a working Vue dashboard: a hand-built SVG waterfall, an orders table whose panel shows where each order's money went, channel and product views, and loading, empty and error states. Sample data, not a client product.",
+      "url": "https://imsemoo.github.io/netto/",
+      "code": "https://github.com/imsemoo/netto",
+      "image": "netto.png"
     },
     {
       "slug": "matn",
