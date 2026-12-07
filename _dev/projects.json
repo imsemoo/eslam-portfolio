@@ -59,6 +59,7 @@
       "cutaway",
       "netto",
       "mo3ta",
+      "familypledge",
       "watad",
       "arbetsbil",
       "aljarmaq",
@@ -1205,6 +1206,36 @@
       }
     },
     {
+      "slug": "familypledge",
+      "name": "Family Pledge",
+      "ar": "ميثاق العائلة",
+      "tier": 1,
+      "client": "Nonprofit family initiative",
+      "where": "",
+      "lang": "ar",
+      "role": "Identity, UX and UI, front-end and the Laravel platform",
+      "stack": [
+        "Laravel",
+        "Livewire",
+        "WebGL"
+      ],
+      "tags": [
+        "apps",
+        "design",
+        "rtl"
+      ],
+      "summary": "A platform rebuild for a nonprofit that asks a whole family to sign one pledge in its family name. The family signs first and saves its account last, with a one-time code, then gets a home of its own: a weekly promise, a book of stamps, a library with a reader and twelve games judged on the server. Arabic, English, Turkish and Indonesian. Logo and characters by Family Pledge. In preview.",
+      "url": "",
+      "image": "familypledge.png",
+      "caption": "in preview",
+      "brief": {
+        "kind": "Nonprofit platform",
+      "wide": true,
+        "text": "The old site put an account, a password and a code in front of the pledge. The new one turns the order around: the family writes its name and watches it appear on the pledge document as it types, signs in three steps, and only then saves the document with a one-time code. The home page opens on a WebGL globe held between the logo's two hands. I built it alone, from the identity system to the Laravel and Livewire platform and its staff dashboard. Logo and characters are the organisation's own art.",
+        "status": "In preview, not public yet"
+      }
+    },
+    {
       "slug": "toolora",
       "name": "Wayfind",
       "tier": 1,
@@ -2018,7 +2049,8 @@
     "ozcar",
     "arbetsbil",
     "besa",
-    "yedibasak"
+    "yedibasak",
+    "familypledge"
   ],
   "index_open": 12,
   "hero": [

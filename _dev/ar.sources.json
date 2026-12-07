@@ -4,7 +4,7 @@
   "filters": "81a25f97c9",
   "hero": "06d345270e",
   "places": "27f5cfaa25",
-  "stack": "063efbb22a"
+  "stack": "392102adbb"
  },
  "projects": {
   "abaad": {
@@ -212,6 +212,14 @@
    "case.system.title": "365ce90ec4",
    "client": "e2702ca8f0",
    "role": "38b47dd077"
+  },
+  "familypledge": {
+   "brief.kind": "dab6cf7749",
+   "brief.status": "3b6c02a0c5",
+   "brief.text": "24b002d80f",
+   "caption": "e999d63c9e",
+   "client": "177f002e25",
+   "role": "d7f3380763"
   },
   "freightzone": {
    "alt": "78cbe23082",
