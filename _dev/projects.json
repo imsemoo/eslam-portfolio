@@ -193,7 +193,7 @@
       "name": "Devlo CMS",
       "ar": "ديفلو",
       "tier": 1,
-      "client": "Newsroom platform running 24 sites",
+      "client": "Newsroom platform running 29 live sites",
       "where": "Türkiye, Palestine, Yemen",
       "lang": "bi",
       "role": "Design, front-end and back-end; product owner of the front-end",
@@ -210,7 +210,7 @@
         "design",
         "rtl"
       ],
-      "summary": "One Laravel application running 24 news and media sites, most of them in Arabic, each with its own theme, modules, languages and editorial team.",
+      "summary": "One Laravel application running 29 live news and media sites, most of them in Arabic, each with its own theme, modules, languages and editorial team.",
       "url": "https://demo.taktek.co/dashboard",
       "image": [
         "qudsn.png",
@@ -218,7 +218,7 @@
         "maktoob.png"
       ],
       "case": {
-        "lede": "One Laravel application runs 24 news and media sites, most of them in Arabic, each with its own theme, modules, languages and editorial team. I designed the editorial panel and the theming model, then built both.",
+        "lede": "One Laravel application runs 29 live news and media sites, most of them in Arabic, each with its own theme, modules, languages and editorial team. I designed the editorial panel and the theming model, then built both.",
         "glance": [
           [
             "Role",
@@ -250,7 +250,7 @@
               "adenicast",
               "arouri"
             ],
-            "caption": "Six of the 24 sites. Same codebase and same modules; the themes, the languages and the switched-on modules differ."
+            "caption": "Six of the 29 live sites. Same codebase and same modules; the themes, the languages and the switched-on modules differ."
           },
           {
             "file": "qudsn-phone",
@@ -293,7 +293,7 @@
           }
         ],
         "result": [
-          "Runs 24 sites, among them Quds News Network, Maktoob Media, Tayaqan, Hodhod, Adeni Cast and the Saleh Al-Arouri archive.",
+          "Runs 29 live sites, among them Quds News Network, Maktoob Media, Tayaqan, Hodhod, Adeni Cast and the Saleh Al-Arouri archive.",
           "Quds News Network, real Chrome users over 28 days: FAST, with LCP at 2.33 s and INP at 104 ms."
         ],
         "reflection": "The guard commands came one at a time, later than they should have: each part of the system needed its check first. Writing the check first forces you to decide what correct means, and that was the part that was actually missing.",
@@ -404,7 +404,7 @@
           }
         }
       },
-      "caption": "24 sites on one codebase"
+      "caption": "29 live sites on one codebase"
     },
     {
       "slug": "musnad",
@@ -2065,8 +2065,8 @@
       "slug": "devlo",
       "desk": "work:qudsn",
       "phone": "qudsn-phone",
-      "note": "24 newsrooms on one codebase",
-      "cap": "Quds News Network, one of the 24 sites on Devlo"
+      "note": "29 live newsrooms on one codebase",
+      "cap": "Quds News Network, one of the 29 live sites on Devlo"
     },
     {
       "slug": "kevla",
