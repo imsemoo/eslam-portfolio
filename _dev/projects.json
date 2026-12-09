@@ -75,6 +75,7 @@
       "matn",
       "yedibasak",
       "tayqan",
+      "silvertrees",
       "creatives",
       "musnad"
     ]
@@ -1230,7 +1231,7 @@
       "caption": "in preview",
       "brief": {
         "kind": "Nonprofit platform",
-      "wide": true,
+        "wide": true,
         "text": "The old site put an account, a password and a code in front of the pledge. The new one turns the order around: the family writes its name and watches it appear on the pledge document as it types, signs in three steps, and only then saves the document with a one-time code. The home page opens on a WebGL globe held between the logo's two hands. I built it alone, from the identity system to the Laravel and Livewire platform and its staff dashboard. Logo and characters are the organisation's own art.",
         "status": "In preview, not public yet"
       }
@@ -1765,6 +1766,47 @@
       "summary": "Bilingual studio site with portfolio and media sections.",
       "url": "https://hivestudio.net/",
       "image": "hive.png"
+    },
+    {
+      "slug": "pnmd",
+      "name": "Palestinian Network for Media Development",
+      "ar": "الشبكة الفلسطينية لتطوير الإعلام",
+      "tier": 3,
+      "client": "Media development foundation",
+      "where": "Palestine",
+      "lang": "bi",
+      "role": "WordPress, bilingual",
+      "stack": [
+        "WordPress"
+      ],
+      "tags": [
+        "company",
+        "rtl"
+      ],
+      "summary": "Bilingual site for a media-development foundation, carrying its news, training programmes, events and podcasts.",
+      "url": "https://pnmdps.org/",
+      "image": "pnmd.png"
+    },
+    {
+      "slug": "silvertrees",
+      "name": "Silvertrees",
+      "tier": 3,
+      "client": "Web development company in Sydney",
+      "where": "Australia",
+      "lang": "en",
+      "role": "Brand system, UI design and front-end",
+      "stack": [
+        "HTML",
+        "CSS"
+      ],
+      "tags": [
+        "company",
+        "design",
+        "brand"
+      ],
+      "summary": "Kept the logo as it was and drew six visual cues from it, then designed and built the site that carries the company's work, products and news.",
+      "url": "",
+      "image": "silvertrees.png"
     },
     {
       "slug": "idd",

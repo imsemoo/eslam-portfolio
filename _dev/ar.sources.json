@@ -438,6 +438,10 @@
    "client": "b6ad9982bb",
    "role": "f1287d5cee"
   },
+  "pnmd": {
+   "client": "dd6d41b5fd",
+   "role": "fabb26dd13"
+  },
   "powerline": {
    "client": "65e50387a5",
    "role": "2247a3a76d"
@@ -454,6 +458,10 @@
    "caption": "91feb17dc2",
    "client": "0420bf5baf",
    "role": "fdff1e5a3c"
+  },
+  "silvertrees": {
+   "client": "0671dd5ead",
+   "role": "d1a79dff3b"
   },
   "skillsbeyond": {
    "client": "28ead19c76",
