@@ -2,7 +2,7 @@
  "lists": {
   "filter_groups": "7eb1861d9c",
   "filters": "81a25f97c9",
-  "hero": "06d345270e",
+  "hero": "2e1f1b761c",
   "places": "27f5cfaa25",
   "stack": "392102adbb"
  },
@@ -154,9 +154,9 @@
    "role": "59eea832ed"
   },
   "devlo": {
-   "caption": "2919f4c544",
+   "caption": "963a631382",
    "case.decision": "8c0b25e031",
-   "case.evidence.0.caption": "7e8441dcf2",
+   "case.evidence.0.caption": "6f38b55335",
    "case.evidence.1.alt": "63712f7399",
    "case.evidence.1.caption": "5c31a9ff9a",
    "case.film.caption": "7a5795a15f",
@@ -167,14 +167,14 @@
    "case.glance.1.1": "7231ca3178",
    "case.glance.2.0": "168c9309eb",
    "case.glance.2.1": "f5ae2a303b",
-   "case.lede": "d7918cdd5a",
+   "case.lede": "9b6ccddb93",
    "case.links.0.label": "6c12a4e155",
    "case.links.1.label": "2bf648ce59",
    "case.links.2.label": "30d02859e0",
    "case.live.label": "792614142d",
    "case.live.text": "561b55f71e",
    "case.reflection": "247c7ccf45",
-   "case.result.0": "2cc2c90adc",
+   "case.result.0": "3013c2d4ec",
    "case.result.1": "a72ee06715",
    "case.story.0.h": "8aad236682",
    "case.story.0.p": "e530764921",
@@ -210,7 +210,7 @@
    "case.system.swatches.5.name": "ecb2285178",
    "case.system.swatches.5.role": "667beb72df",
    "case.system.title": "365ce90ec4",
-   "client": "e2702ca8f0",
+   "client": "808dc3bf2d",
    "role": "38b47dd077"
   },
   "familypledge": {
@@ -514,7 +514,7 @@
   "briefs": "0080560f8c",
   "contact": "964234b838",
   "foot": "6bd3c8e914",
-  "head": "577c68375d",
+  "head": "f0b8175fdf",
   "hero": "20bb49942c",
   "index": "484bd956cc",
   "measured": "bc6823164d",

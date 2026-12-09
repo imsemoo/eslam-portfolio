@@ -193,7 +193,7 @@
       "name": "Devlo CMS",
       "ar": "ديفلو",
       "tier": 1,
-      "client": "Newsroom platform running 29 live sites",
+      "client": "Newsroom platform running 38 live sites",
       "where": "Türkiye, Palestine, Yemen",
       "lang": "bi",
       "role": "Design, front-end and back-end; product owner of the front-end",
@@ -210,7 +210,7 @@
         "design",
         "rtl"
       ],
-      "summary": "One Laravel application running 29 live news and media sites, most of them in Arabic, each with its own theme, modules, languages and editorial team.",
+      "summary": "One Laravel application running 38 live news and media sites, most of them in Arabic, each with its own theme, modules, languages and editorial team.",
       "url": "https://demo.taktek.co/dashboard",
       "image": [
         "qudsn.png",
@@ -218,7 +218,7 @@
         "maktoob.png"
       ],
       "case": {
-        "lede": "One Laravel application runs 29 live news and media sites, most of them in Arabic, each with its own theme, modules, languages and editorial team. I designed the editorial panel and the theming model, then built both.",
+        "lede": "One Laravel application runs 38 live news and media sites, most of them in Arabic, each with its own theme, modules, languages and editorial team. I designed the editorial panel and the theming model, then built both.",
         "glance": [
           [
             "Role",
@@ -250,7 +250,7 @@
               "adenicast",
               "arouri"
             ],
-            "caption": "Six of the 29 live sites. Same codebase and same modules; the themes, the languages and the switched-on modules differ."
+            "caption": "Six of the 38 live sites. Same codebase and same modules; the themes, the languages and the switched-on modules differ."
           },
           {
             "file": "qudsn-phone",
@@ -293,7 +293,7 @@
           }
         ],
         "result": [
-          "Runs 29 live sites, among them Quds News Network, Maktoob Media, Tayaqan, Hodhod, Adeni Cast and the Saleh Al-Arouri archive.",
+          "Runs 38 live sites, among them Quds News Network, Maktoob Media, Tayaqan, Hodhod, Adeni Cast and the Saleh Al-Arouri archive.",
           "Quds News Network, real Chrome users over 28 days: FAST, with LCP at 2.33 s and INP at 104 ms."
         ],
         "reflection": "The guard commands came one at a time, later than they should have: each part of the system needed its check first. Writing the check first forces you to decide what correct means, and that was the part that was actually missing.",
@@ -315,7 +315,7 @@
           "Devlo's evidence is the sites, not the panel: demo.taktek.co/dashboard redirects to a login, so the editorial panel could not be captured. A screenshot of the panel (dashboard, sidebar, a module switched off) would show the design side directly.",
           "The old Quds case credited Quds with the 749 KB to 78 KB font cut. Your GitHub write-up places that audit on maktoobmedia.com, so it now sits under Maktoob. If Quds got the same pass, add it back to the Quds paragraph.",
           "IWAD is live at wardefense.institute, but its sections are still empty, so the grid shows the theme build with sample content. Recapture the hubs from the live site once the first publications are out.",
-          "Site count: you said about 25 live on 2026-09-28. Both pages and both intro films say 24, so give the exact live count and all four get updated together (the films' text lives in the motion workspace, devlo-intro and devlo-intro-ar).",
+          "Site count: 38 checked live on 2026-12-09, each page carrying the Devlo CMS generator tag or theme assets. Seven more installs (filistin, palestineonline, palonline, palplus, pdforce, sunbird, theinside) have no known domain yet. Both intro films still say 24 (motion workspace, devlo-intro and devlo-intro-ar).",
           "The guard commands were written by a teammate, so the story now credits one."
         ],
         "live": {
@@ -404,7 +404,7 @@
           }
         }
       },
-      "caption": "29 live sites on one codebase"
+      "caption": "38 live sites on one codebase"
     },
     {
       "slug": "musnad",
@@ -2065,8 +2065,8 @@
       "slug": "devlo",
       "desk": "work:qudsn",
       "phone": "qudsn-phone",
-      "note": "29 live newsrooms on one codebase",
-      "cap": "Quds News Network, one of the 29 live sites on Devlo"
+      "note": "38 live newsrooms on one codebase",
+      "cap": "Quds News Network, one of the 38 live sites on Devlo"
     },
     {
       "slug": "kevla",
